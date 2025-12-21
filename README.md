@@ -33,30 +33,17 @@ aws cli --version
 
 ## Install eksctl
 
-curl -O https://s3.us-west-2.amazonaws.com/amazon-eks/1.34.1/2025-09-19/bin/linux/amd64/kubectl
+curl -sLO https://github.com/weaveworks/eksctl/releases/latest/download/eksctl_Linux_amd64.tar.gz
 
-(Optional)  curl -O https://s3.us-west-2.amazonaws.com/amazon-eks/1.34.1/2025-09-19/bin/linux/amd64/kubectl.sha256
-tar -xzf eksctl_$PLATFORM.tar.gz -C /tmp && rm eksctl_$PLATFORM.tar.gz
+tar -xzf eksctl_Linux_amd64.tar.gz && sudo mv eksctl /usr/local/bin
 
-(Optional) sha256sum -c kubectl.sha256
+eksctl version
 
-chmod +x ./kubectl
 
-mkdir -p $HOME/bin && cp ./kubectl $HOME/bin/kubectl && export PATH=$HOME/bin:$PATH
-
-After installing eksctl, now install kubectl 
-
-Now check version
-
-eksctl 
 
 ## Install Kubectl
 
 curl -O https://s3.us-west-2.amazonaws.com/amazon-eks/1.34.1/2025-09-19/bin/linux/amd64/kubectl
-
-(Optional) curl -O https://s3.us-west-2.amazonaws.com/amazon-eks/1.34.1/2025-09-19/bin/linux/amd64/kubectl.sha256
-
-(Optional) sha256sum -c kubectl.sha256
 
 chmod +x ./kubectl
 
