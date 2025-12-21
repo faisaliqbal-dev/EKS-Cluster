@@ -56,5 +56,5 @@ echo 'export PATH=$HOME/bin:$PATH' >> ~/.bashrc
 
 eksctl --help for help
 
-eksctl create cluster --name k8s-cluster --region ap-south-1 --nodegroup-name my-node --node-type t2.medium --node 2 --managed 
+eksctl create cluster --name k8s-cluster --region ap-south-1 --nodegroup-name my-node --node-type t2.medium --nodes 2 --managed 
 
