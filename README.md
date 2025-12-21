@@ -31,6 +31,11 @@ check version
 
 aws cli --version
 
+Configuration
+
+aws configure
+
+
 ## Install eksctl
 
 curl -sLO https://github.com/weaveworks/eksctl/releases/latest/download/eksctl_Linux_amd64.tar.gz
